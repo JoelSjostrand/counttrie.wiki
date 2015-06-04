@@ -15,10 +15,18 @@ To install, type:
     t.add("ACGT")
     t.add("ACGGG")
     t.add("CGGGG")
-    print ("ACGT" in t)`
+    print ("ACGT" in t)
 
 
+## List of supported methods (may change)
 
+    def add(self, str seq, int count=1):
+        '''Adds a sequence to the tree.'''
+    
+    def __iadd__(self, str seq):
+        '''Adds a sequence'''
 
+    def __contains__(self, str seq):
+        '''Returns true if a tree contains a sequence.'''
 
 
