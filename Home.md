@@ -10,12 +10,12 @@ To install, type:
 
 ## Typical usage:
 
-`import counttrie.counttrie as ct
-t = ct.CountTrie()
-t.add("ACGT")
-t.add("ACGGG")
-t.add("CGGGG")
-print ("ACGT" in t)`
+    import counttrie.counttrie as ct
+    t = ct.CountTrie()
+    t.add("ACGT")
+    t.add("ACGGG")
+    t.add("CGGGG")
+    print ("ACGT" in t)`
 
 
 
